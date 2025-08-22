@@ -7,8 +7,11 @@ An automated tool that analyzes videos using AI and creates engaging short-form 
 - 🤖 **AI-Powered Analysis**: Uses Google's Gemini API to analyze video content
 - ⭐ **Smart Segment Detection**: Automatically identifies interesting moments
 - ✂️ **Automated Editing**: Cuts and stitches segments into short videos
+- 🖥️ **User-Friendly GUI**: Easy-to-use graphical interface with drag & drop
 - 🎯 **Configurable Settings**: Customize analysis thresholds and segment lengths
 - 👀 **Preview Mode**: Analyze videos without creating output files
+- 📊 **Real-time Progress**: Visual progress tracking and detailed results
+- 💻 **Cross-Platform**: Works on Windows, macOS, and Linux
 
 ## Setup
 
@@ -47,6 +50,27 @@ sudo apt update && sudo apt install ffmpeg
 ```
 
 ## Usage
+
+### 🖥️ GUI Application (Recommended)
+
+The easiest way to use MakeAShort is through the graphical interface:
+
+**Windows:**
+```bash
+run_gui.bat
+```
+
+**macOS/Linux:**
+```bash
+./run_gui.sh
+```
+
+**Or directly:**
+```bash
+python gui_app.py
+```
+
+### 💻 Command Line Interface
 
 ### Create a Short Video
 

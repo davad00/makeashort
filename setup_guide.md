@@ -1,8 +1,16 @@
 # Quick Setup Guide
 
+## For Windows Users
+👉 **See `WINDOWS_SETUP.md` for Windows-specific instructions and troubleshooting**
+
 ## 1. Install Dependencies
 ```bash
 pip install -r requirements.txt
+```
+
+**Windows users:**
+```cmd
+py -m pip install -r requirements.txt
 ```
 
 ## 2. Get Google Gemini API Key
@@ -17,12 +25,25 @@ GEMINI_API_KEY=paste_your_api_key_here
 ```
 
 ## 4. Test with a Sample Video
+
+**Windows (recommended):**
+```cmd
+run_gui.bat
+```
+
+**Command line:**
 ```bash
 # Preview what segments would be created (no output file)
 python main.py preview your_video.mp4
 
 # Create a short video
 python main.py create your_video.mp4 --output short_video.mp4
+```
+
+**Windows command line:**
+```cmd
+py main.py preview your_video.mp4
+py main.py create your_video.mp4 --output short_video.mp4
 ```
 
 ## 5. Customize Settings (Optional)
